@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quaderni Operai - Mappa Interventi</title>
+
+
+    <!-- ========================= -->
+    <!-- LEAFLET CSS -->
+    <!-- ========================= -->
+
+    <link 
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+
+
+    <!-- ========================= -->
+    <!-- MARKER CLUSTER CSS -->
+    <!-- ========================= -->
+
+    <link 
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.css"
+    />
+
+    <link 
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.Default.css"
+    />
+
+
+    <!-- ========================= -->
+    <!-- CSS PERSONALIZZATO -->
+    <!-- ========================= -->
+
+    <link 
+    rel="stylesheet"
+    href="css/style.css"
+    />
+
+
+</head>
+
+
+<body>
+
+
+    <!-- ========================= -->
+    <!-- CONTENITORE MAPPA -->
+    <!-- ========================= -->
+
+    <div id="map"></div>
+
+
+
+    <!-- ========================= -->
+    <!-- LEAFLET JS -->
+    <!-- ========================= -->
+
+    <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+    </script>
+
+
+
+    <!-- ========================= -->
+    <!-- MARKER CLUSTER JS -->
+    <!-- QUESTO RISOLVE L.markerClusterGroup -->
+    <!-- ========================= -->
+
+    <script
+    src="https://unpkg.com/leaflet.markercluster/dist/leaflet.markercluster.js">
+    </script>
+
+
+
+    <!-- ========================= -->
+    <!-- DATI INTERVENTI L1-L8 -->
+    <!-- DEVE ESSERE PRIMA DI app.js -->
+    <!-- ========================= -->
+
+    <script src="js/interventi.js"></script>
+
+
+
+    <!-- ========================= -->
+    <!-- SCRIPT PRINCIPALE -->
+    <!-- ========================= -->
+
+    <script src="js/app.js"></script>
+
+
+
+</body>
+
+</html>
